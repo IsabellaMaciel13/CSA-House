@@ -1,3 +1,8 @@
+/*  Name:
+    Assignment: House Project Midterm
+    Date:
+ */
+
 public class HouseRunner
 {
     public static void main(String[] args)
